@@ -1,8 +1,8 @@
 """HA-freie Spec-Deklaration für Benni Core · Day State.
 
 Erster der drei "Herzen" der neuen benni_core-Architektur:
-day_state, context_state, activity_state. Plus später benni_core_devices als
-Device Layer.
+day_state, context_state, activity_state. Der Device Layer ist als
+Standalone-Integration extrahiert.
 
 Spec lebt isoliert in _spec.py damit die Modul-Registry sie ohne vollständigen
 HA-Import laden kann (siehe modules/__init__.py).

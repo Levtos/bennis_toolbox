@@ -22,12 +22,11 @@ INTEGRATION_DIR = CC / "bennis_toolbox"
 MODULES_DIR = INTEGRATION_DIR / "modules"
 
 EXPECTED_MODULE_IDS: set[str] = {
-    # benni_core_* — neues Fundament (drei Herzen + Device Layer).
+    # benni_core_* — neues Fundament.
     # Siehe memory/toolbox_rebuild_plan.md.
     "benni_core_day_state",
     "benni_core_user_state",
     "benni_core_presence_state",
-    "benni_core_devices",
     # Alt-Module bleiben bis zur Migration auf das neue Fundament.
     "benni_context",
     "benni_media_context",
