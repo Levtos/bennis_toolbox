@@ -32,7 +32,6 @@ REGISTERED_MODULE_IDS: Final[tuple[str, ...]] = (
     "benni_context",
     "benni_media_context",
     "notification_router",
-    "plug_policy_engine",
     "maw",
     "cover_policy",
 )
