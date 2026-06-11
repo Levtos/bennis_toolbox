@@ -32,7 +32,6 @@ EXPECTED_MODULE_IDS: set[str] = {
     "benni_context",
     "benni_media_context",
     "notification_router",
-    "plug_policy_engine",
     "maw",
     "cover_policy",
 }
@@ -46,7 +45,6 @@ LEGACY_TOP_LEVEL_DOMAINS: set[str] = {
     "benni_context",
     "benni_media_context",
     "notification_router",
-    "plug_policy_engine",
     "maw",
 }
 
@@ -290,8 +288,6 @@ LEGACY_WS_PATTERNS: tuple[str, ...] = (
     "'benni_media_context/",
     '"notification_router/',
     "'notification_router/",
-    '"plug_policy_engine/',
-    "'plug_policy_engine/",
     '"maw/',
     "'maw/",
 )
